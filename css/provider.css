@@ -1,0 +1,5 @@
+/* Provider + admin extras: calendar */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.cal b{text-align:center;font-size:.8rem;color:var(--muted)}
+.cal button{min-height:58px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font:600 .95rem var(--sans);color:var(--ink);cursor:pointer;transition:transform .15s var(--ease),border-color .2s,background .2s}
+.cal button:hover{transform:translateY(-2px);border-color:var(--v)}.cal button.b{background:#dcf3e6;border-color:#b6e2c8}.cal button.p{background:#fff1cc;border-color:#f3d98a}.cal button.sel{outline:3px solid var(--v);outline-offset:1px}
+.cal i{display:block;font-size:.68rem;font-style:normal;font-weight:500;color:var(--muted)}canvas{max-width:100%}.card.pad+.card.pad{margin-top:var(--s2)}

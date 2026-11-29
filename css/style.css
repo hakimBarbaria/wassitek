@@ -121,8 +121,6 @@ dialog{border:0;border-radius:26px;padding:2rem;box-shadow:var(--sh2);width:min(
 .rate{display:flex;flex-direction:row-reverse;justify-content:flex-end;border:0;padding:0;margin:.5rem 0}.rate input{position:absolute;opacity:0}.rate label{font-size:2rem;color:#d9d2ee;cursor:pointer;margin:0 .1rem;transition:color .15s,transform .15s}
 .rate label:hover,.rate label:hover~label,.rate input:checked~label{color:#e8a100}.rate label:hover{transform:scale(1.18)}.rate input:focus-visible+label{outline:3px solid var(--sun);border-radius:6px}
 .hero-card .ic .bi{color:var(--v);font-size:2.2rem}
-.filters{position:sticky;top:.5rem;z-index:5}
-@media(min-width:900px){.filters{top:1rem}}
 
 /* mobile fix: backdrop-filter on .nav made the fixed bottom tab bar position itself inside the top bar and cover the bell/logout buttons */
 @media(max-width:899px){
